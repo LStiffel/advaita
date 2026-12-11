@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa2f99c349b9ce64da9a569af972562e, type: 3}
+  m_Name: SpearDash
+  m_EditorClassIdentifier: 
+  attackName: SpearDash
+  inputAction:
+    m_Name: SpearDash
+    m_Type: 1
+    m_ExpectedControlType: 
+    m_Id: 35334e56-0eec-4326-8576-63d7081cbad4
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  cooldown: 1
+  enduranceUsed: 20
+  equipmentUsed: 6
+  baseDamage: 20
+  range: 0.5
+  canMove: 1
+  doDash: 1
+  hitFromBody: 1

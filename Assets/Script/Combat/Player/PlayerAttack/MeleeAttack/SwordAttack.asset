@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa2f99c349b9ce64da9a569af972562e, type: 3}
+  m_Name: SwordAttack
+  m_EditorClassIdentifier: 
+  attackName: SwordAttack
+  inputAction:
+    m_Name: SwordAttack
+    m_Type: 1
+    m_ExpectedControlType: 
+    m_Id: e5b15046-4b26-43cf-8b6e-ffa6472f3f92
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings: []
+    m_Flags: 0
+  cooldown: 0.4
+  enduranceUsed: 10
+  equipmentUsed: 5
+  baseDamage: 4
+  range: 0.9
+  canMove: 1
+  doDash: 0

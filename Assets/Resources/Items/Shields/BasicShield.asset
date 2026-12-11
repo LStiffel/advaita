@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b250c462b6fc3e4f9b30a078821ea2a, type: 3}
+  m_Name: BasicShield
+  m_EditorClassIdentifier: 
+  itemName: Basic Shield
+  effects: []
+  icon: {fileID: 21300000, guid: 59c998d1f9afc68438f34934b2e9e7e5, type: 3}
+  validSlot: 7
+  damageReductionPercent: 0.8

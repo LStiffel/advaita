@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a919b86d4c721ce488931cddcbbb7bef, type: 3}
+  m_Name: InstructriceSecondDialogue
+  m_EditorClassIdentifier: 
+  speakerName: Instructor
+  portrait: {fileID: 4848234979682687405, guid: 031ec608cf7a5f84ea243884b360efd8, type: 3}
+  lines:
+  - speakerName: 
+    portrait: {fileID: 0}
+    text: "You have learned well. But soon you will face one of your comrades, and they will not hold back."
+    hasChoices: 0
+    endsDialogue: 0
+    choices: []
+    hasEvent: 0
+    afterLineEvent: 
+  - speakerName: 
+    portrait: {fileID: 0}
+    text: "Take the armor from the chest nearby. When that fight comes, you will need it."
+    hasChoices: 0
+    endsDialogue: 1
+    choices: []
+    hasEvent: 1
+    afterLineEvent: openBossDoor;endDemo

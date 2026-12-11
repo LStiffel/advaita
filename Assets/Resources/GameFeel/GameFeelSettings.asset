@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c737075151d4b43a5fd7d4427f1136f, type: 3}
+  m_Name: GameFeelSettings
+  m_EditorClassIdentifier:
+  hitStop: 0.06
+  hitShakePixels: 1
+  hitShakeDuration: 0.12
+  hitFlashDuration: 0.1
+  hitFlashColor: {r: 1, g: 1, b: 1, a: 1}
+  hitSparkCount: 6
+  hitSparkColor: {r: 1, g: 0.85, b: 0.55, a: 1}
+  hitClip: {fileID: 8300000, guid: 60cf4d2e3c8635c4e861cdef5357c32f, type: 3}
+  hitVolume: 0.6
+  parryStop: 0.14
+  parryShakePixels: 3
+  parryShakeDuration: 0.25
+  parryFlashDuration: 0.18
+  parryEnemyFlashColor: {r: 1, g: 1, b: 1, a: 1}
+  parryPlayerFlashColor: {r: 1, g: 0.95, b: 0.7, a: 0.8}
+  parryRingCount: 12
+  parrySparkCount: 8
+  parrySparkColor: {r: 1, g: 0.95, b: 0.6, a: 1}
+  parryClip: {fileID: 8300000, guid: 60cf4d2e3c8635c4e861cdef5357c32f, type: 3}
+  parryVolume: 0.8
+  parryPitch: 1.5
+  jumpStretch: {x: 0.8, y: 1.25}
+  doubleJumpStretch: {x: 0.85, y: 1.15}
+  squashDuration: 0.18
+  jumpDustCount: 6
+  jumpClip: {fileID: 8300000, guid: 6b4318e8c46fddf44b9ea7261b120b50, type: 3}
+  jumpVolume: 0.4
+  landMinSpeed: 4
+  landMaxSpeed: 20
+  landSquashMin: 0.1
+  landSquashMax: 0.3
+  landDustMin: 4
+  landDustMax: 12
+  landShakeThreshold: 0.75
+  landClip: {fileID: 8300000, guid: 5325a422cba6d1847970f9a58eae4cb7, type: 3}
+  landVolume: 0.5
+  enemyDeathClip: {fileID: 8300000, guid: 60cf4d2e3c8635c4e861cdef5357c32f, type: 3}
+  hurtClip: {fileID: 8300000, guid: 60cf4d2e3c8635c4e861cdef5357c32f, type: 3}
+  dashClip: {fileID: 8300000, guid: aa5afae48f35c5f4183d4837e5be751f, type: 3}
+  chestOpenClip: {fileID: 8300000, guid: 5325a422cba6d1847970f9a58eae4cb7, type: 3}
+  chestRewardClip: {fileID: 8300000, guid: 9b5b8915e193b5e4b9d1a7c371406a63, type: 3}
+  checkpointChargeClip: {fileID: 8300000, guid: aa5afae48f35c5f4183d4837e5be751f, type: 3}
+  checkpointBurstClip: {fileID: 8300000, guid: 5325a422cba6d1847970f9a58eae4cb7, type: 3}
+  checkpointChimeClip: {fileID: 8300000, guid: 9b5b8915e193b5e4b9d1a7c371406a63, type: 3}
+  pickupClip: {fileID: 8300000, guid: 9b5b8915e193b5e4b9d1a7c371406a63, type: 3}
+  levelUpBurstClip: {fileID: 8300000, guid: 5325a422cba6d1847970f9a58eae4cb7, type: 3}
+  levelUpChimeClip: {fileID: 8300000, guid: 9b5b8915e193b5e4b9d1a7c371406a63, type: 3}
+  dustColor: {r: 0.7019608, g: 0.72156864, b: 0.83137256, a: 1}
+  dustShadeColor: {r: 0.49411765, g: 0.5019608, b: 0.56078434, a: 1}
+  shakeFrequency: 30

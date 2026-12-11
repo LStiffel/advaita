@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a919b86d4c721ce488931cddcbbb7bef, type: 3}
+  m_Name: InstructriceFirstDialogue
+  m_EditorClassIdentifier: 
+  speakerName: Instructor
+  portrait: {fileID: 4848234979682687405, guid: 031ec608cf7a5f84ea243884b360efd8, type: 3}
+  typingSound: {fileID: 0}
+  lines:
+  - speakerName: Instructor
+    portrait: {fileID: 4848234979682687405, guid: 031ec608cf7a5f84ea243884b360efd8, type: 3}
+    text: 'Hello recruit. Tomorrow we leave for the front: rebels from Helheim are
+      attacking us at the border.'
+    hasChoices: 0
+    endsDialogue: 0
+    choices: []
+    hasEvent: 0
+    afterLineEvent: 
+  - speakerName: Instructor
+    portrait: {fileID: 4848234979682687405, guid: 031ec608cf7a5f84ea243884b360efd8, type: 3}
+    text: I hope you still know how to fight. If you want, we can go over the basics
+      together.
+    hasChoices: 1
+    endsDialogue: 0
+    choices:
+    - choiceText: Yes (do the tutorial)
+      nextLineIndex: 2
+      endsDialogue: 0
+      hasEvent: 0
+      onChooseEvent: 
+    - choiceText: No (skip to the test)
+      nextLineIndex: 3
+      endsDialogue: 0
+      hasEvent: 0
+      onChooseEvent: 
+    hasEvent: 0
+    afterLineEvent: 
+  - speakerName: Instructor
+    portrait: {fileID: 4848234979682687405, guid: 031ec608cf7a5f84ea243884b360efd8, type: 3}
+    text: Very well, then run the training course. I'll meet you at the end.
+    hasChoices: 0
+    endsDialogue: 1
+    choices: []
+    hasEvent: 0
+    afterLineEvent: 
+  - speakerName: 
+    portrait: {fileID: 0}
+    text: Are you sure? (This project is a demo and skipping the tutorial skips most
+      of the content)
+    hasChoices: 1
+    endsDialogue: 0
+    choices:
+    - choiceText: Yes (skip to the end)
+      nextLineIndex: 4
+      endsDialogue: 0
+      hasEvent: 0
+      onChooseEvent: 
+    - choiceText: No (run the training course)
+      nextLineIndex: 2
+      endsDialogue: 0
+      hasEvent: 0
+      onChooseEvent: 
+    hasEvent: 1
+    afterLineEvent: 
+  - speakerName: Instructor
+    portrait: {fileID: 4848234979682687405, guid: 031ec608cf7a5f84ea243884b360efd8, type: 3}
+    text: Very well, then take this equipment and let's go straight to the end of
+      the training course.
+    hasChoices: 0
+    endsDialogue: 1
+    choices: []
+    hasEvent: 1
+    afterLineEvent: skipTutorial
