@@ -6,7 +6,7 @@ The goal is a demo that feels good to play. Hits, jumps, chests and level-ups al
 
 <!-- TODO: add a gameplay GIF / video here -->
 
-**Play it in the browser:** <!-- TODO: itch.io link -->
+**Play it in the browser:** [phonoxe.itch.io/advaita](https://phonoxe.itch.io/advaita)
 
 **Status:** in progress. The demo level is playable from start to finish. Right now I'm polishing the visuals and the game feel.
 
@@ -81,7 +81,7 @@ Assets/
 1. Open the folder with **Unity 6000.4.2f1** (or a newer 6000.4 version)
 2. Open `Assets/Scenes/MainMenu.unity` and press Play
 
-**Note:** the third-party art packs are **not included** in this repository, because their licenses don't allow redistributing them. They are the Hero Knight player and enemy sprites, the Cainos *Pixel Art Platformer - Village Props* environment, the *Plains* biome background, *Pixel Adventure 1*, the *2D Metroidvania Controller* pack and the wood UI packs. The project still compiles and all the code, scenes and prefabs are here, but most sprites will show up as missing in the editor. To see the game as intended, play the build linked above.
+**Note:** the third-party art packs are **not included** in this repository, because their licenses don't allow redistributing them. They are the Hero Knight player and enemy sprites, the Cainos *Pixel Art Platformer - Village Props* environment, the *Plains* biome background, *Pixel Adventure 1*, the *2D Metroidvania Controller* pack and the wood UI packs. The project still compiles and all the code, scenes and prefabs are here, but most sprites will show up as missing in the editor. To see the game as intended, play the [build on itch.io](https://phonoxe.itch.io/advaita).
 
 ### Controls
 | Action | Key |
